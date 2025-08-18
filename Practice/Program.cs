@@ -30,13 +30,13 @@ internal class Program
         }
         if (sum % nums.Length != 0) // нет делимости суммы фишек на количество мест -- распределения поровну не выйдет
         {
-            Console.WriteLine("");
-            Console.WriteLine("Задача нерешаема: невозможно распределить фишки поровну");
+            // Console.WriteLine("");
+            // Console.WriteLine("Задача нерешаема: невозможно распределить фишки поровну");
             return;
         }
         else
-            Console.WriteLine("");
-        Console.WriteLine("Задача решаема, дём дальш");
+        //     Console.WriteLine("");
+        // Console.WriteLine("Задача решаема, дём дальш");
 
 
         // вычисляем подходящее место для старта фасовки (int nums[])
@@ -46,22 +46,35 @@ internal class Program
 
         // 2
         // адаптировал с кода из StackOverflow (https://ru.stackoverflow.com/questions/464364/)
-        int numsShift = 0;
-        int numsTmp = nums[nums.Length - 1];
-        Console.WriteLine(numsTmp);
-        for (int i = nums.Length - 1; i != 0; i--)
+        int numsTmp;
+        int balanceSum = 0;
+        for (int numsShift = 1; numsShift < nums.Length; numsShift++)
         {
-            nums[i] = nums[i - 1];
+            numsTmp = nums[nums.Length - 1];
+            // Console.WriteLine(numsTmp);
+            for (int i = nums.Length - 1; i != 0; i--)
+            {
+                nums[i] = nums[i - 1];
+                balanceSum += nums[i];
+            }
+            nums[0] = numsTmp; // спасибо нейронке, подсобила с арифметикой
+
+            
+            // debug
+            for (int i = 0; i < nums.Length; i++)
+            {
+                Console.Write("numsAlt[{0}] = {1}; ", i, nums[i]);
+            }
+            Console.Write("\n");
+
         }
-        nums[0] = numsTmp;
-        for (int i = 0; i < nums.Length; i++)
-        {
-            Console.Write("numsAlt[{0}] = {1}; ", i, nums[i]);
-        }
+
+        //
+
     }
     // 1
     // немного костыльный инпут для функции, но да ладно
-    private static int[] BalanceCalc(int numsShift, int sum, int[] nums, int numsTmp)
+    private static int[] BalanceCalc(int sum, int[] nums)
     {
         int perSeet = sum / nums.Length; // столько фишек должно оказаться у каждого
         int[] balance = new int[nums.Length]; // разница между исходным кол-вом фишек и конечным
@@ -77,7 +90,7 @@ internal class Program
         Console.Write("\n");
         return (balance);
     }
-    // осталось сделать цикл вычисления балансов со всеми сдвигами в массиве,
-    //          просуммировать модули массивов балансов и найти наименьший модуль    
+    // осталось сделать цикл вычисления балансов со всеми сдвигами в массиве, (сдвиги готовы)
+    //          просуммировать модули массивов балансов и найти наименьший модуль  
         
 }

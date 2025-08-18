@@ -8,19 +8,19 @@
     "net9.0": []
   },
   "packageFolders": {
-    "C:\\Users\\SooLo\\.nuget\\packages\\": {}
+    "C:\\Users\\user\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\# GIT\\eLaboTech\\Practice\\Practice\\Practice.csproj",
+      "projectUniqueName": "C:\\Git\\eLab\\practice\\Practice\\Practice.csproj",
       "projectName": "Practice",
-      "projectPath": "D:\\# GIT\\eLaboTech\\Practice\\Practice\\Practice.csproj",
-      "packagesPath": "C:\\Users\\SooLo\\.nuget\\packages\\",
-      "outputPath": "D:\\# GIT\\eLaboTech\\Practice\\Practice\\obj\\",
+      "projectPath": "C:\\Git\\eLab\\practice\\Practice\\Practice.csproj",
+      "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
+      "outputPath": "C:\\Git\\eLab\\practice\\Practice\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\SooLo\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net9.0"

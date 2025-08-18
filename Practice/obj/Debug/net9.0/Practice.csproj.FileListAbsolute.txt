@@ -25,3 +25,31 @@ D:\# GIT\eLaboTech\Practice\Practice\obj\Debug\net9.0\refint\Practice.dll
 D:\# GIT\eLaboTech\Practice\Practice\obj\Debug\net9.0\Practice.pdb
 D:\# GIT\eLaboTech\Practice\Practice\obj\Debug\net9.0\Practice.genruntimeconfig.cache
 D:\# GIT\eLaboTech\Practice\Practice\obj\Debug\net9.0\ref\Practice.dll
+C:\Git\eLab\practice\Practice\bin\Debug\net9.0\appsettings.Development.json
+C:\Git\eLab\practice\Practice\bin\Debug\net9.0\appsettings.json
+C:\Git\eLab\practice\Practice\bin\Debug\net9.0\Practice.staticwebassets.endpoints.json
+C:\Git\eLab\practice\Practice\bin\Debug\net9.0\Practice.exe
+C:\Git\eLab\practice\Practice\bin\Debug\net9.0\Practice.deps.json
+C:\Git\eLab\practice\Practice\bin\Debug\net9.0\Practice.runtimeconfig.json
+C:\Git\eLab\practice\Practice\bin\Debug\net9.0\Practice.dll
+C:\Git\eLab\practice\Practice\bin\Debug\net9.0\Practice.pdb
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\Practice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\Practice.AssemblyInfoInputs.cache
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\Practice.AssemblyInfo.cs
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\Practice.csproj.CoreCompileInputs.cache
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\Practice.MvcApplicationPartsAssemblyInfo.cache
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\Practice.sourcelink.json
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\scopedcss\bundle\Practice.styles.css
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\staticwebassets.build.json
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\staticwebassets.development.json
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\Practice.dll
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\refint\Practice.dll
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\Practice.pdb
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\Practice.genruntimeconfig.cache
+C:\Git\eLab\practice\Practice\obj\Debug\net9.0\ref\Practice.dll
